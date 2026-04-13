@@ -1,0 +1,54 @@
+{
+    "displayName": "Finamp Remote (Jellyfin)",
+    "uuid": "a6b65413-a612-4b61-8fb0-a2cf2a34525d",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+        "aplite",
+        "basalt",
+        "chalk",
+        "diorite",
+        "emery",
+        "flint",
+        "gabbro"
+    ],
+    "watchapp": {
+        "watchface": false
+    },
+    "messageKeys": {
+        "Command": 10000,
+        "TrackTitle": 10001,
+        "Artist": 10002,
+        "Album": 10003,
+        "Status": 10004
+    },
+    "resources": {
+        "media": []
+    },
+    "companionApp": {
+        "android": {
+            "url": "https://github.com/unicornsonlsd/finamp",
+            "apps": [
+                {
+                    "package": "com.unicornsonlsd.finamp"
+                },
+                {
+                    "package": "com.unicornsonlsd.finamp.debug"
+                }
+            ]
+        }
+    },
+    "name": "finamp-remote",
+    "shortName": "Finamp Remote (Jellyfin)",
+    "longName": "Finamp Remote (Jellyfin)",
+    "versionLabel": "1.0",
+    "companyName": "Tanner Meade",
+    "appKeys": {
+        "Command": 10000,
+        "TrackTitle": 10001,
+        "Artist": 10002,
+        "Album": 10003,
+        "Status": 10004
+    },
+    "capabilities": []
+}

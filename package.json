@@ -1,0 +1,55 @@
+{
+  "name": "finamp-remote",
+  "author": "Tanner Meade",
+  "version": "1.0.0",
+  "description": "Pebble companion for Finamp, the Jellyfin music player. This requires some changes that I've made to finamp as well. I'll be making a pull request to try to get them accepted into the official finamp app, but for now you can compile the app yourself from this repo: https://github.com/tannermeade/finamp",
+  "keywords": [
+    "pebble-app",
+    "music",
+    "jellyfin",
+    "finamp"
+  ],
+  "private": false,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Finamp Remote (Jellyfin)",
+    "uuid": "a6b65413-a612-4b61-8fb0-a2cf2a34525d",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "Command",
+      "TrackTitle",
+      "Artist",
+      "Album",
+      "Status"
+    ],
+    "resources": {
+      "media": []
+    },
+    "companionApp": {
+      "android": {
+        "url": "https://github.com/unicornsonlsd/finamp",
+        "apps": [
+          {
+            "package": "com.unicornsonlsd.finamp"
+          },
+          {
+            "package": "com.unicornsonlsd.finamp.debug"
+          }
+        ]
+      }
+    }
+  }
+}
